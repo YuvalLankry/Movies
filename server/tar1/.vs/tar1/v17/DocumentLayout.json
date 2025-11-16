@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\bl\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\bl\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\controllers\\castscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\controllers\\castscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\tar1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\tar1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\bl\\models\\cast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\bl\\models\\cast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\Program.cs",
+              "RelativeDocumentMoniker": "tar1\\Program.cs",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\Program.cs",
+              "RelativeToolTip": "tar1\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:25:18.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tar1.csproj",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\tar1.csproj",
+              "RelativeDocumentMoniker": "tar1\\tar1.csproj",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\tar1.csproj",
+              "RelativeToolTip": "tar1\\tar1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-15T15:01:26.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\BL\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "tar1\\BL\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\BL\\Models\\Movie.cs",
+              "RelativeToolTip": "tar1\\BL\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:48:34.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "tar1\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "tar1\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:43:42.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CastsController.cs",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\Controllers\\CastsController.cs",
+              "RelativeDocumentMoniker": "tar1\\Controllers\\CastsController.cs",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\Controllers\\CastsController.cs",
+              "RelativeToolTip": "tar1\\Controllers\\CastsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:53:43.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cast.cs",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\BL\\Models\\Cast.cs",
+              "RelativeDocumentMoniker": "tar1\\BL\\Models\\Cast.cs",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\server\\tar1\\tar1\\BL\\Models\\Cast.cs",
+              "RelativeToolTip": "tar1\\BL\\Models\\Cast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:46:17.04Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
