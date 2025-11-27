@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\tar1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|c:\\users\\yuval lankry\\onedrive - ruppin students and teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\tar1\\dal\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}|tar1\\tar1.csproj|solutionrelative:tar1\\dal\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBservice.cs",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\tar1\\DAL\\DBservice.cs",
+              "RelativeDocumentMoniker": "tar1\\DAL\\DBservice.cs",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\tar1\\DAL\\DBservice.cs",
+              "RelativeToolTip": "tar1\\DAL\\DBservice.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:04:06.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\tar1\\appsettings.json",
+              "RelativeDocumentMoniker": "tar1\\appsettings.json",
+              "ToolTip": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\\u05E9\u05D5\u05DC\u05D7\u05DF \u05D4\u05E2\u05D1\u05D5\u05D3\u05D4\\movies\\movies\\server\\tar1\\tar1\\appsettings.json*",
+              "RelativeToolTip": "tar1\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T09:02:12.376Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tar1", "tar1\tar1.csproj", "{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1ACC44B1-9BC1-48A1-8A46-1DE2C159EC7B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7DE0B3A8-E44F-4896-BC3D-99DF47989D95}
+	EndGlobalSection
+EndGlobal

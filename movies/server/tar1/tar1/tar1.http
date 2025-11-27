@@ -1,0 +1,6 @@
+@tar1_HostAddress = http://localhost:5209
+
+GET {{tar1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
