@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "BO/XnVuCQfo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Yuval Lankry\\OneDrive - Ruppin Students and Teachers\\שולחן העבודה\\movies\\server\\tar1\\tar1\\tar1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Yuval Lankry\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\Yuval Lankry\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",
+    "C:\\Users\\Yuval Lankry\\.nuget\\packages\\swashbuckle.aspnetcore\\6.6.2\\swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "C:\\Users\\Yuval Lankry\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.6.2\\swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "C:\\Users\\Yuval Lankry\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.6.2\\swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "C:\\Users\\Yuval Lankry\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.6.2\\swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}
